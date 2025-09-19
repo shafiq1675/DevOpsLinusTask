@@ -1,0 +1,147 @@
+ 1  2025-09-19 11:19:51 pwd
+    2  2025-09-19 11:19:51 cd .
+    3  2025-09-19 11:19:51 ls
+    4  2025-09-19 11:19:51 pwd
+    5  2025-09-19 11:19:51 cd ./
+    6  2025-09-19 11:19:51 pwd
+    7  2025-09-19 11:19:51 cd /
+    8  2025-09-19 11:19:51 pwd
+    9  2025-09-19 11:19:51 ls
+   10  2025-09-19 11:19:51 cd bin
+   11  2025-09-19 11:19:51 ls
+   12  2025-09-19 11:19:51 cd .
+   13  2025-09-19 11:19:51 pwd
+   14  2025-09-19 11:19:51 cd
+   15  2025-09-19 11:19:51 pwd
+   16  2025-09-19 11:19:51 echo saeed.txt
+   17  2025-09-19 11:19:51 ls
+   18  2025-09-19 11:19:51 touch saeed.txt
+   19  2025-09-19 11:19:51 ls
+   20  2025-09-19 11:19:51 whoami
+   21  2025-09-19 11:19:51 pwd
+   22  2025-09-19 11:19:51 sudo apt update && apt upgrade
+   23  2025-09-19 11:19:51 sudo su
+   24  2025-09-19 11:19:51 sudo apt update && apt upgrade
+   25  2025-09-19 11:19:51 version
+   26  2025-09-19 11:19:51 -v
+   27  2025-09-19 11:19:51 v
+   28  2025-09-19 11:19:51 lsb_release -a
+   29  2025-09-19 11:19:51 sudo apt install nginx
+   30  2025-09-19 11:19:51 systemctl status nginx
+   31  2025-09-19 11:19:51 systemctl status ssh
+   32  2025-09-19 11:19:51 systemctl status
+   33  2025-09-19 11:19:51 systemctl status nginx
+   34  2025-09-19 11:19:51 cd /mnt
+   35  2025-09-19 11:19:51 cd /mnt/c/
+   36  2025-09-19 11:19:51 ls
+   37  2025-09-19 11:19:51 cd /mnt
+   38  2025-09-19 11:19:51 ls
+   39  2025-09-19 11:19:51 cd d
+   40  2025-09-19 11:19:51 ls
+   41  2025-09-19 11:19:51 mkdir devOps-task
+   42  2025-09-19 11:19:51 cd devOps-task
+   43  2025-09-19 11:19:51 touch app.log
+   44  2025-09-19 11:19:51 echo Sure, here's a dummy log file with five different error messages.
+   45  2025-09-19 11:19:51 ```
+   46  2025-09-19 11:19:51 2025-09-19 11:14:00,123 [INFO] Application startup successful.
+   47  2025-09-19 11:19:51 2025-09-19 11:14:05,456 [INFO] User 'admin' logged in from 192.168.1.10
+   48  2025-09-19 11:19:51 2025-09-19 11:14:10,789 [WARN] Deprecated API endpoint '/api/v1/legacy_data' was accessed. Please update your client.
+   49  2025-09-19 11:19:51 2025-09-19 11:14:15,012 [ERROR] Database connection failed: Connection refused. Check database service status.
+   50  2025-09-19 11:19:51 2025-09-19 11:14:20,345 [INFO] Processing batch job 'report_generation'.
+   51  2025-09-19 11:19:51 2025-09-19 11:14:25,678 [ERROR] NullPointerException: Cannot read field 'user.profile' because 'user' is null.
+   52  2025-09-19 11:19:51 2025-09-19 11:14:30,901 [INFO] Batch job 'report_generation' completed successfully.
+   53  2025-09-19 11:19:51 2025-09-19 11:14:35,234 [ERROR] FileNotFoundError: The file 'C:\data\config.json' could not be found.
+   54  2025-09-19 11:19:51 2025-09-19 11:14:40,567 [INFO] HTTP request received from 10.0.0.5: GET /api/v2/status
+   55  2025-09-19 11:19:51 2025-09-19 11:14:45,890 [ERROR] Network timeout: Request to external API 'https://external-service.com/api/status' timed out after 5000ms.
+   56  2025-09-19 11:19:51 2025-09-19 11:14:50,123 [INFO] User 'guest' attempted to access restricted resource '/admin/panel'.
+   57  2025-09-19 11:19:51 2025-09-19 11:14:55,456 [ERROR] AccessDeniedException: User 'guest' does not have sufficient permissions.
+   58  2025-09-19 11:19:51 2025-09-19 11:15:00,789 [INFO] Application is shutting down.
+   59  2025-09-19 11:19:51  >> app.log
+   60  2025-09-19 11:19:51 :wq
+   61  2025-09-19 11:20:00 cd /mnt
+   62  2025-09-19 11:20:04 cd d
+   63  2025-09-19 11:20:06 ls
+   64  2025-09-19 11:20:17 cd devOps-task
+   65  2025-09-19 11:20:20 ls
+   66  2025-09-19 11:21:04 cat << EOF >> app.log
+2025-09-19 11:14:00,123 [INFO] Application startup successful.
+2025-09-19 11:14:05,456 [INFO] User 'admin' logged in from 192.168.1.10
+2025-09-19 11:14:10,789 [WARN] Deprecated API endpoint '/api/v1/legacy_data' was accessed. Please update your client.
+2025-09-19 11:14:15,012 [ERROR] Database connection failed: Connection refused. Check database service status.
+2025-09-19 11:14:20,345 [INFO] Processing batch job 'report_generation'.
+2025-09-19 11:14:25,678 [ERROR] NullPointerException: Cannot read field 'user.profile' because 'user' is null.
+2025-09-19 11:14:30,901 [INFO] Batch job 'report_generation' completed successfully.
+2025-09-19 11:14:35,234 [ERROR] FileNotFoundError: The file 'C:\data\config.json' could not be found.
+2025-09-19 11:14:40,567 [INFO] HTTP request received from 10.0.0.5: GET /api/v2/status
+2025-09-19 11:14:45,890 [ERROR] Network timeout: Request to external API 'https://external-service.com/api/status' timed out after 5000ms.
+2025-09-19 11:14:50,123 [INFO] User 'guest' attempted to access restricted resource '/admin/panel'.
+2025-09-19 11:14:55,456 [ERROR] AccessDeniedException: User 'guest' does not have sufficient permissions.
+2025-09-19 11:15:00,789 [INFO] Application is shutting down.
+EOF
+
+   67  2025-09-19 11:24:16 echo app.log
+   68  2025-09-19 11:24:45 cat app.log
+   69  2025-09-19 11:34:06 touch find_error.sh
+   70  2025-09-19 11:34:39 cat << EOF >> find_error
+#!/bin/bash
+
+# This script finds lines with "error" (case-insensitive) in a log file.
+# Usage: ./find_errors.sh <log_file_path>
+
+grep -i "error" "$1"
+EOF
+
+   71  2025-09-19 11:35:09 chmod +x find_errors.sh
+   72  2025-09-19 11:35:18 chmod +x find_error.sh
+   73  2025-09-19 11:35:50 ./find_error.sh app.log
+   74  2025-09-19 11:40:05 cat find_error.sh
+   75  2025-09-19 11:41:32 cat << EOF >> find_error.sh
+#!/bin/bash
+grep -i "error" logfile.log
+EOF
+
+   76  2025-09-19 11:41:53 cat find_error
+   77  2025-09-19 11:42:47 ./find_error.sh
+   78  2025-09-19 18:44:40 cd ./
+   79  2025-09-19 18:44:44 cd .
+   80  2025-09-19 18:44:48 cd
+   81  2025-09-19 18:44:56 cd /mnt
+   82  2025-09-19 18:45:03 cd d
+   83  2025-09-19 18:45:17 mkdir project
+   84  2025-09-19 18:45:24 cd project
+   85  2025-09-19 18:45:54 touch notes.txt
+   86  2025-09-19 18:58:11 cat << EOF >> notes.txt
+hello sir
+hello student
+what is your is goal
+only sleep
+that's nich
+EOF
+
+   87  2025-09-19 18:59:02 echo notes.txt
+   88  2025-09-19 18:59:22 cat notes.txt
+   89  2025-09-19 19:09:19 touch print_credential.sh
+   90  2025-09-19 19:09:53 cat << EOF >> print_credential.sh
+#!/bin/bash
+
+# promote for email
+read -p "Enter Email: " email
+
+read -s -p "Enter Password: " password
+echo
+
+echo "Email: $email"
+echo "Password: $password"
+EOF
+
+   91  2025-09-19 19:15:05 ./print_credential.sh
+   92  2025-09-19 19:16:18 chmod +x print_credential.sh
+   93  2025-09-19 19:16:20 ./print_credential.sh
+   94  2025-09-19 19:17:26 cat print_credential.sh
+   95  2025-09-19 19:19:06 ./print_credential.sh
+   96  2025-09-19 20:38:39 history | grep "$(date +%F)"
+   97  2025-09-19 20:39:05 cd
+   98  2025-09-19 20:39:08 history | grep "$(date +%F)"
+   99  2025-09-19 20:40:02 echo $HISTTIMEFORMAT
+  100  2025-09-19 20:40:11 export HISTTIMEFORMAT="%F %T "
+  101  2025-09-19 20:40:18 history

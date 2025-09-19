@@ -1,0 +1,20 @@
+ 
+   89  2025-09-19 19:09:19 touch print_credential.sh
+   90  2025-09-19 19:09:53 cat << EOF >> print_credential.sh
+#!/bin/bash
+
+# promote for email
+read -p "Enter Email: " email
+
+read -s -p "Enter Password: " password
+echo
+
+echo "Email: $email"
+echo "Password: $password"
+EOF
+
+   91  2025-09-19 19:15:05 ./print_credential.sh
+   92  2025-09-19 19:16:18 chmod +x print_credential.sh
+   93  2025-09-19 19:16:20 ./print_credential.sh
+   94  2025-09-19 19:17:26 cat print_credential.sh
+   95  2025-09-19 19:19:06 ./print_credential.sh

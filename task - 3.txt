@@ -1,0 +1,20 @@
+ 
+   81  2025-09-19 18:44:56 cd /mnt
+   82  2025-09-19 18:45:03 cd d
+   83  2025-09-19 18:45:17 mkdir project
+   84  2025-09-19 18:45:24 cd project
+   85  2025-09-19 18:45:54 touch notes.txt
+   86  2025-09-19 18:58:11 cat << EOF >> notes.txt
+	hello sir
+	hello student
+	what is your is goal
+	only sleep
+	that's nich
+	EOF
+
+   87  2025-09-19 18:59:02 echo notes.txt
+   88  2025-09-19 18:59:22 cat notes.txt
+   
+    ls -l notes.txt
+	-rwxrwxrwx 1 saeed saeed 0 Sep 19 20:43 notes.txt
+   

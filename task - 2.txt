@@ -1,0 +1,31 @@
+   41  2025-09-19 11:19:51 mkdir devOps-task
+   42  2025-09-19 11:19:51 cd devOps-task
+   43  2025-09-19 11:19:51 touch app.log
+
+   61  2025-09-19 11:20:00 cd /mnt
+   62  2025-09-19 11:20:04 cd d
+   63  2025-09-19 11:20:06 ls
+   64  2025-09-19 11:20:17 cd devOps-task
+   65  2025-09-19 11:20:20 ls
+   66  2025-09-19 11:21:04 cat << EOF >> app.log
+	2025-09-19 11:14:00,123 [INFO] Application startup successful.
+	2025-09-19 11:14:05,456 [INFO] User 'admin' logged in from 192.168.1.10
+	2025-09-19 11:14:10,789 [WARN] Deprecated API endpoint '/api/v1/legacy_data' was accessed. Please update your client.
+	2025-09-19 11:14:15,012 [ERROR] Database connection failed: Connection refused. Check database service status.
+	2025-09-19 11:14:20,345 [INFO] Processing batch job 'report_generation'.
+	2025-09-19 11:14:25,678 [ERROR] NullPointerException: Cannot read field 'user.profile' because 'user' is null.
+	2025-09-19 11:14:30,901 [INFO] Batch job 'report_generation' completed successfully.
+	2025-09-19 11:14:35,234 [ERROR] FileNotFoundError: The file 'C:\data\config.json' could not be found.
+	2025-09-19 11:14:40,567 [INFO] HTTP request received from 10.0.0.5: GET /api/v2/status
+	2025-09-19 11:14:45,890 [ERROR] Network timeout: Request to external API 'https://external-service.com/api/status' timed out after 5000ms.
+	2025-09-19 11:14:50,123 [INFO] User 'guest' attempted to access restricted resource '/admin/panel'.
+	2025-09-19 11:14:55,456 [ERROR] AccessDeniedException: User 'guest' does not have sufficient permissions.
+	2025-09-19 11:15:00,789 [INFO] Application is shutting down.
+	EOF
+
+#!/bin/bash
+grep -i "error" logfile.log
+EOF
+
+76  2025-09-19 11:41:53 cat find_error
+77  2025-09-19 11:42:47 ./find_error.sh

@@ -1,0 +1,6 @@
+#!/bin/bash
+
+# This script finds lines with "error" (case-insensitive) in a log file.
+# Usage: ./find_errors.sh <log_file_path>
+
+grep -i "error" ""
